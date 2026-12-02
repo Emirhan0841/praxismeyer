@@ -121,7 +121,11 @@
 
             <!-- Vimeo-Video zum Workshop 2026: Zwei-Klick-Lösung (Datenschutz) -->
             <div style="max-width: 760px; width: 100%; margin: 0 auto">
-              <div class="video-wrap video-consent">
+              <div
+                class="video-wrap video-consent"
+                data-src="https://player.vimeo.com/video/1235335152?app_id=122963"
+                data-title="A new Approach to Ashi Point Acupuncture – Thomas Meyer (Vimeo)"
+              >
                 <div
                   style="
                     position: absolute;
@@ -169,10 +173,8 @@
               function loadVimeoConsent(btn) {
                 var wrap = btn.closest(".video-consent");
                 var iframe = document.createElement("iframe");
-                iframe.src =
-                  "https://player.vimeo.com/video/1235335152?app_id=122963";
-                iframe.title =
-                  "A new Approach to Ashi Point Acupuncture – Thomas Meyer (Vimeo)";
+                iframe.src = wrap.getAttribute("data-src");
+                iframe.title = wrap.getAttribute("data-title");
                 iframe.setAttribute(
                   "allow",
                   "fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
@@ -1120,24 +1122,40 @@
             </p>
           </div>
           <div style="max-width: 760px; margin: 0 auto">
-            <div class="video-wrap">
-              <iframe
-                title="Bindegewebsdiagnostik – Dr. Thomas Meyer"
-                src="https://player.vimeo.com/video/320448299?h=4330896fc2"
-                width="640"
-                height="360"
-                frameborder="0"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allow="
-                  autoplay;
-                  fullscreen;
-                  picture-in-picture;
-                  clipboard-write;
-                  encrypted-media;
+            <div
+              class="video-wrap video-consent"
+              data-src="https://player.vimeo.com/video/320448299?h=4330896fc2"
+              data-title="Bindegewebsdiagnostik – Dr. Thomas Meyer (Vimeo)"
+            >
+              <div
+                style="
+                  position: absolute;
+                  inset: 0;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 1rem;
+                  padding: 1.5rem;
+                  color: #fff;
+                  text-align: center;
+                  font-family: var(--font-sans);
                 "
-                allowfullscreen
               >
-              </iframe>
+                <p style="margin: 0; max-width: 46ch; line-height: 1.6">
+                  Video: Bindegewebsdiagnostik · Thomas Meyer. Beim Laden des
+                  Videos wird eine Verbindung zu Vimeo (USA) hergestellt. Dabei
+                  werden Daten wie deine IP-Adresse übertragen. Details in der
+                  <a href="datenschutz.html" style="color: #fff; text-decoration: underline">Datenschutzerklärung</a>.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  onclick="loadVimeoConsent(this)"
+                >
+                  Video laden
+                </button>
+              </div>
             </div>
             <p
               style="
