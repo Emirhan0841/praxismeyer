@@ -91,6 +91,101 @@
               margin: 0 auto;
             "
           >
+            <!-- Meyer 2026 - WFAS Bad Zurzach Workshop (neuester Eintrag) -->
+            <article class="pub-card">
+              <div>
+                <p class="pub-meta">
+                  2026 · Workshop · WFAS International Symposium on
+                  Acupuncture-Moxibustion · Bad Zurzach, Switzerland ·
+                  13.–16.08.2026
+                </p>
+                <h2 class="pub-title">
+                  A new Approach to Ashi Point Acupuncture
+                </h2>
+                <p class="pub-subtitle">Workshop</p>
+                <p
+                  style="
+                    font-size: 0.97rem;
+                    color: var(--color-text-light);
+                    line-height: 1.7;
+                  "
+                >
+                  Meyer, T. (2026). A new Approach to Ashi Point Acupuncture.
+                  Based on subcutaneous connective tissue palpation. Workshop.
+                  In: 2026 WFAS International Symposium on
+                  Acupuncture-Moxibustion, 13.–16.08.2026. Bad Zurzach,
+                  Switzerland.
+                </p>
+              </div>
+            </article>
+
+            <!-- Vimeo-Video zum Workshop 2026: Zwei-Klick-Lösung (Datenschutz) -->
+            <div style="max-width: 760px; width: 100%; margin: 0 auto">
+              <div class="video-wrap video-consent">
+                <div
+                  style="
+                    position: absolute;
+                    inset: 0;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 1rem;
+                    padding: 1.5rem;
+                    color: #fff;
+                    font-family: var(--font-sans);
+                  "
+                >
+                  <p style="margin: 0; max-width: 46ch; line-height: 1.6">
+                    Video: A new Approach to Ashi Point Acupuncture · Thomas
+                    Meyer. Beim Laden des Videos wird eine Verbindung zu Vimeo
+                    (USA) hergestellt. Dabei werden Daten wie deine IP-Adresse
+                    übertragen. Details in der
+                    <a href="datenschutz.html" style="color: #fff; text-decoration: underline">Datenschutzerklärung</a>.
+                  </p>
+                  <button
+                    type="button"
+                    class="btn btn-primary"
+                    onclick="loadVimeoConsent(this)"
+                  >
+                    Video laden
+                  </button>
+                </div>
+              </div>
+              <p
+                style="
+                  text-align: center;
+                  margin-top: 1rem;
+                  font-size: 0.88rem;
+                  color: var(--color-text-muted);
+                  font-family: var(--font-sans);
+                "
+              >
+                Video: A new Approach to Ashi Point Acupuncture · Thomas Meyer ·
+                Vimeo
+              </p>
+            </div>
+            <script>
+              function loadVimeoConsent(btn) {
+                var wrap = btn.closest(".video-consent");
+                var iframe = document.createElement("iframe");
+                iframe.src =
+                  "https://player.vimeo.com/video/1235335152?app_id=122963";
+                iframe.title =
+                  "A new Approach to Ashi Point Acupuncture – Thomas Meyer (Vimeo)";
+                iframe.setAttribute(
+                  "allow",
+                  "fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                );
+                iframe.setAttribute("allowfullscreen", "");
+                iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+                iframe.style.cssText =
+                  "position:absolute;inset:0;width:100%;height:100%;border:none;";
+                wrap.innerHTML = "";
+                wrap.appendChild(iframe);
+              }
+            </script>
+
             <!-- Meyer 2025 - Journal of Acupuncture and Herbs -->
             <article class="pub-card">
               <img
